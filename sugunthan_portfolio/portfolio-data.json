@@ -1,0 +1,137 @@
+{
+  "profile": {
+    "name": "Sugunthan Selvarasu",
+    "title": "Project Management Professional (PMP®)",
+    "email": "sugu.salem@gmail.com",
+    "phone": "+91 9994756856",
+    "linkedin": "https://www.linkedin.com/in/sugunthan-selvarasu-pmp®-a76b3bab",
+    "photo": "https://d2xsxph8kpxj0f.cloudfront.net/310519663069754988/Vptf2a69YRiKYbAgGwnmYN/sugunthan-profile_7f5a479c.png",
+    "heroBg": "https://d2xsxph8kpxj0f.cloudfront.net/310519663069754988/Vptf2a69YRiKYbAgGwnmYN/hero-background-LRwdoSjrHrtzVfdJYBcAFY.webp",
+    "summary": "Competent and result-oriented professional with Mechanical Engineering background, offering over 16 years of experience in Telecom Infrastructure, EPC/TSP domain. Proven expertise in project management, site supervision, and execution of telecom infrastructure projects across India, Myanmar, Nepal, and Saudi Arabia.",
+    "experience": "16+ years in Telecom Infrastructure | 9 years India | 5 years Myanmar & Nepal | 3 years Saudi Arabia"
+  },
+  "keyCompetencies": [
+    {
+      "name": "Strategic Technology Infrastructure Management",
+      "icon": "https://d2xsxph8kpxj0f.cloudfront.net/310519663069754988/Vptf2a69YRiKYbAgGwnmYN/competency-strategic-management-e9xZsbJQ9fQgTy3ANCcECm.webp",
+      "description": "Planning and managing large-scale telecom infrastructure projects with strategic oversight"
+    },
+    {
+      "name": "Technical Support & Expertise",
+      "icon": "https://d2xsxph8kpxj0f.cloudfront.net/310519663069754988/Vptf2a69YRiKYbAgGwnmYN/competency-technical-support-F2Szh3REbjXGzxdA5MbdT6.webp",
+      "description": "Providing comprehensive technical solutions for power systems, AC/DC equipment, and site infrastructure"
+    },
+    {
+      "name": "Cost Reduction & Optimization",
+      "icon": "https://d2xsxph8kpxj0f.cloudfront.net/310519663069754988/Vptf2a69YRiKYbAgGwnmYN/competency-cost-reduction-oESUBFS8QxzwjbHAJcPoPq.webp",
+      "description": "Minimizing operational expenses through preventive maintenance and resource optimization"
+    },
+    {
+      "name": "Project Execution & Delivery",
+      "icon": "https://d2xsxph8kpxj0f.cloudfront.net/310519663069754988/Vptf2a69YRiKYbAgGwnmYN/competency-project-execution-4brBta2tTcj2LxuLcNTnru.webp",
+      "description": "Delivering projects on time and within budget with zero time/cost overruns"
+    }
+  ],
+  "careerGlimpse": [
+    {
+      "company": "Bondada Engineering Ltd",
+      "location": "India",
+      "position": "Circle Operation Head - TN",
+      "duration": "Feb 2023 - July 2025",
+      "description": "Led the execution of BSNL 4G Roll-out project, deploying 300 4G sites using Atmanirbhar Bharat 4G technology stack. Project valued at INR 160 Crores, funded by USOF.",
+      "keyAchievements": [
+        "Oversaw end-to-end implementation including site acquisition and passive infra setup",
+        "Managed cross-functional teams and vendors for timely delivery",
+        "Ensured compliance with BSNL standards and government guidelines",
+        "Delivered project within budget and on schedule"
+      ]
+    },
+    {
+      "company": "Sama Gulf",
+      "location": "Saudi Arabia",
+      "position": "Senior Project Manager",
+      "duration": "May 2021 - Jan 2023",
+      "description": "Spearheaded end-to-end project management for Saudi Telecom Company infrastructure development projects.",
+      "keyAchievements": [
+        "Managed multiple large-scale projects from planning to execution",
+        "Supervised power projects including end-of-life swaps and optimization",
+        "Handled RFI, RFP, RFQ material and technical submittals",
+        "Maintained 99.98% infrastructure uptime as per SLA guidelines"
+      ]
+    },
+    {
+      "company": "Bester Telecom",
+      "location": "Saudi Arabia",
+      "position": "Planning & Technical Support Pre-sales",
+      "duration": "Feb 2020 - April 2021",
+      "description": "Provided planning, pre-sale coordination, and technical support for telecom active/passive infrastructure projects.",
+      "keyAchievements": [
+        "Coordinated BOQ, RFI, RFP, RFQ, and site inspection activities",
+        "Provided technical support for Tawal Tower & STCS projects",
+        "Facilitated STC, Zain & Mobily operations in Saudi Central & West regions",
+        "Minimized power issues and maintained 99.98% infrastructure uptime"
+      ]
+    },
+    {
+      "company": "CCS @ China International Telecommunication Construction Corp",
+      "location": "Myanmar & Nepal",
+      "position": "Technical Support Pre-Sales",
+      "duration": "March 2017 - November 2019",
+      "description": "Managed turnkey telecom site construction with focus on power systems and infrastructure readiness.",
+      "keyAchievements": [
+        "Ensured uninterrupted power services across multiple regions",
+        "Coordinated SMC for leading teams and controlling field staff",
+        "Implemented preventive and corrective maintenance schedules",
+        "Analyzed and optimized power equipment and energy consumption"
+      ]
+    }
+  ],
+  "demonstratedExpertise": [
+    "Developing, maintaining, and tracking implementation project plans from initiation to completion",
+    "Managing techno-commercial aspects and preparing technical budgets and business plans",
+    "Fulfilling stakeholder requirements and managing resources throughout project lifecycle",
+    "Monitoring contractor performance and deploying vendors for timely supply and installation",
+    "Maintaining project quality and managing resource requests and project reporting",
+    "Streamlining systems for managing critical spares inventory",
+    "Reducing maintenance consumable costs through preventive/predictive maintenance",
+    "Monitoring and controlling service delivery levels, SLA compliance, and resource utilization",
+    "Initiating customer meetings and conducting periodic audits for policy compliance"
+  ],
+  "academia": [
+    {
+      "qualification": "Diploma in Mechanical Engineering",
+      "institution": "The Salem Polytechnic College",
+      "details": "Dept. of Technical Education, Tamil Nadu - India"
+    },
+    {
+      "qualification": "National Trade Certificate",
+      "institution": "Industrial Training Institute",
+      "details": "India"
+    },
+    {
+      "qualification": "Secondary School",
+      "institution": "Tamil Nadu School Education Department",
+      "details": "India"
+    }
+  ],
+  "certifications": [
+    "PMP® (Project Management Professional)",
+    "Document Controller and EDMS Implementation",
+    "Document Control - Workflow Management",
+    "ISO Standards Training",
+    "EHS, QA & QC Training",
+    "Fire & Safety Training"
+  ],
+  "itSkills": [
+    "MS Office Suite",
+    "Client Project Management Tools",
+    "Windows OS & Internet Applications",
+    "Project Scheduling and Control Tools"
+  ],
+  "personalInfo": {
+    "dateOfBirth": "24th January 1980"
+  },
+  "images": {
+    "expertiseBg": "https://d2xsxph8kpxj0f.cloudfront.net/310519663069754988/Vptf2a69YRiKYbAgGwnmYN/expertise-background-C4i9rzhHTkCx5aBBmK5gBz.webp"
+  }
+}
